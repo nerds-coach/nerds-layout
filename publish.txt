@@ -1,0 +1,9 @@
+total 830400
+-rw-r--r-- 1 runner runner       425 Dec 20 06:04 SHA256SUMS.txt
+-rw-r--r-- 1 runner runner 370471962 Dec 20 06:03 designcraft-0.23.0-macos-universal.dmg
+-rw-r--r-- 1 runner runner 185355484 Dec 20 06:03 designcraft-0.23.0-windows-x64-portable.zip
+-rw-r--r-- 1 runner runner 145723392 Dec 20 06:03 designcraft-0.23.0-windows-x64.msi
+-rw-r--r-- 1 runner runner 148767191 Dec 20 06:04 designcraft-cli-0.23.0-macos-universal.zip
+54639 /home/runner/work/_temp/notes.md
+https://github.com/nerds-coach/nerds-layout/releases/tag/untagged-64e34b73ddfbd081fc74
+https://github.com/nerds-coach/nerds-layout/releases/tag/v0.23.0
